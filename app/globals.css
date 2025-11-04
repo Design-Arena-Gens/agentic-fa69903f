@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 18 18 20;
+  --fg: 243 244 246;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--fg));
+  background: radial-gradient(1200px 800px at 20% -10%, rgba(94, 234, 212, 0.15), transparent 60%),
+              radial-gradient(1000px 600px at 120% 20%, rgba(147, 197, 253, 0.15), transparent 60%),
+              rgb(var(--bg));
+}
+
+.container {
+  @apply mx-auto max-w-6xl px-4;
+}
+
+.card {
+  @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur-lg shadow-lg;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium transition-colors;
+}
+.btn-primary {
+  @apply bg-emerald-500 text-white hover:bg-emerald-600 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+.btn-secondary {
+  @apply bg-white/10 text-white hover:bg-white/20;
+}
+
+.input {
+  @apply w-full rounded-lg border border-white/10 bg-white/5 px-3 py-2 outline-none placeholder:text-white/50 focus:ring-2 focus:ring-emerald-400;
+}
